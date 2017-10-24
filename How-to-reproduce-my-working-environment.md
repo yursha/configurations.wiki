@@ -5,6 +5,9 @@ I like cheap hardware. I'm typing this from a 15' refurbished Acer Chromebook CB
 I'm using [Crouton](https://github.com/dnschneid/crouton) to have a Linux shell in my Chrome OS. I'm currently using Debian Stretch distro with Crouton and chroot.
 
 # Software
+This section explains how to set up software.
 
 ## Git
 `sudo apt-get git`
+`git config --global user.name "Alex Yursha"`
+`git config --global user.email "alexyursha@gmail.com"`
