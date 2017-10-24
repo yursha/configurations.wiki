@@ -20,7 +20,7 @@ If you don't have SSH keys create them.
 ssh-keygen
 ```
 
-If BitBucket or GitHub is not configured to work your keys add your public key to them.
+If BitBucket or GitHub are not configured to work with your keys add your public key to them.
 ```
 cat ~/.ssh/id_rsa.pub # then copy-paste
 ```
