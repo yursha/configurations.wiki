@@ -14,6 +14,11 @@ sudo apt-get install vim
 
 Copy file from https://raw.githubusercontent.com/yursha/dot-config/master/.vimrc to `~/.vimrc`.
 
+## Tmux
+```
+sudo apt-get install tmux
+```
+
 ## Git
 ```
 sudo apt-get install git
