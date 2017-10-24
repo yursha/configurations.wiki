@@ -8,6 +8,8 @@ I'm using [Crouton](https://github.com/dnschneid/crouton) to have a Linux shell 
 This section explains how to set up software.
 
 ## Git
-`sudo apt-get git`
-`git config --global user.name "Alex Yursha"`
-`git config --global user.email "alexyursha@gmail.com"`
+```
+sudo apt-get git
+git config --global user.name "Alex Yursha"
+git config --global user.email "alexyursha@gmail.com"
+```
