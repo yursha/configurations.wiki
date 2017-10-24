@@ -13,3 +13,25 @@ sudo apt-get git
 git config --global user.name "Alex Yursha"
 git config --global user.email "alexyursha@gmail.com"
 ```
+
+## SSH
+If you don't have SSH keys create them.
+```
+ssh-keygen
+```
+
+If BitBucket or GitHub is not configured to work your keys add your public key to them.
+```
+cat ~/.ssh/id_rsa.pub # then copy-paste
+```
+
+Verify you can access BitBucket and GitHub.
+```
+ssh -T git@bitbucket.org
+```
+
+Use `ssh-agent` to avoid retyping your password every time.
+```
+exec ssh-agent bash
+ssh-add
+```
