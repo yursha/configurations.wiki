@@ -5,6 +5,9 @@ I like cheap hardware. I'm typing this from a 15' refurbished Acer Chromebook CB
 I'm using [Crouton](https://github.com/dnschneid/crouton) to have a Linux shell in my Chrome OS. I'm currently using Debian Stretch distro with Crouton and chroot.
 
 ## Post-installation
+### Locales
+Locales set up is important. Tmux will not work if default locale is not setup to `en_US.UTF-8`.
+
 Make sure locales are set-up properly. `dpkg-reconfigure` comes in `debconf` package in Debian Stretch, but it should be installed by default.
 ```
 sudo apt-get install locales
