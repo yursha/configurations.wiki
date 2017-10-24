@@ -7,9 +7,16 @@ I'm using [Crouton](https://github.com/dnschneid/crouton) to have a Linux shell 
 # Software
 This section explains how to set up software.
 
+## Vim
+```
+sudo apt-get install vim
+```
+
+Copy file from https://raw.githubusercontent.com/yursha/dot-config/master/.vimrc to `~/.vimrc`.
+
 ## Git
 ```
-sudo apt-get git
+sudo apt-get install git
 git config --global user.name "Alex Yursha"
 git config --global user.email "alexyursha@gmail.com"
 ```
