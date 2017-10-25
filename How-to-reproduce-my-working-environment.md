@@ -59,6 +59,7 @@ cat ~/.ssh/id_rsa.pub # then copy-paste
 Verify you can access BitBucket and GitHub.
 ```
 ssh -T git@bitbucket.org
+ssh -T git@github.com
 ```
 
 Use `ssh-agent` to avoid retyping your password every time.
