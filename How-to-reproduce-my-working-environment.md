@@ -69,6 +69,7 @@ ssh-add
 ```
 
 # Colors
+```
 #002b36 // black dark
 #073642 // black light
 #586e75 // dark grey
@@ -113,3 +114,4 @@ color12 = lighter grey
 color13 = violet
 color14 = light grey
 color15 = white light
+```
