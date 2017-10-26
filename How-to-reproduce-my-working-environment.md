@@ -79,14 +79,6 @@ For Gnome Terminal - manually set this colors.
 #93a1a1 // light grey
 #eee8d5 // white dark
 #fdf6e3 // white light
-
-background // white light
-foreground // black light
-fadeColor // white light
-cursorColor // dark grey
-pointerColorBackground // light grey
-pointerColorForeground // dark grey
-
 #b58900 // yellow
 #cb4b16 // orange
 #dc322f // red
@@ -95,6 +87,13 @@ pointerColorForeground // dark grey
 #268bd2 // blue
 #2aa198 // cyan
 #859900 // green
+
+background = white light
+foreground // black light
+fadeColor // white light
+cursorColor // dark grey
+pointerColorBackground // light grey
+pointerColorForeground // dark grey
 
 // Dark colors
 color0 = black dark
