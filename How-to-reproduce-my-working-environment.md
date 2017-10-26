@@ -69,4 +69,4 @@ ssh-add
 ```
 
 # Colors
-Go to https://github.com/solarized to set up colors pleasant for the eye.
+Go to https://github.com/solarized to set up colors pleasant for the eye. Then manually type https://github.com/solarized/xresources/blob/master/Xresources.light colors into your Gnome Terminal.
