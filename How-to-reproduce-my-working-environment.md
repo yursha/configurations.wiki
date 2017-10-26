@@ -69,6 +69,7 @@ ssh-add
 ```
 
 # Colors
+For Gnome Terminal - manually set this colors.
 ```
 #002b36 // black dark
 #073642 // black light
