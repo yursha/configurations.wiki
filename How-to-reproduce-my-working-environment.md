@@ -69,4 +69,47 @@ ssh-add
 ```
 
 # Colors
-Go to https://github.com/solarized to set up colors pleasant for the eye. Then manually type https://github.com/solarized/xresources/blob/master/Xresources.light colors into your Gnome Terminal.
+#002b36 // black dark
+#073642 // black light
+#586e75 // dark grey
+#657b83 // darker grey
+#839496 // lighter grey
+#93a1a1 // light grey
+#eee8d5 // white dark
+#fdf6e3 // white light
+
+background // white light
+foreground // darker grey
+fadeColor // white light
+cursorColor // dark grey
+pointerColorBackground // light grey
+pointerColorForeground // dark grey
+
+#b58900 // yellow
+#cb4b16 // orange
+#dc322f // red
+#d33682 // magenta
+#6c71c4 // violet
+#268bd2 // blue
+#2aa198 // cyan
+#859900 // green
+
+// Dark colors
+color0 = black dark
+color1 = red
+color2 = green
+color3 = yellow
+color4 = blue
+color5 = magenta
+color6 = cyan
+color7 = white dark
+
+// Light colors
+color8 = black light
+color9 = orange
+color10 = dark grey
+color11 = darker grey
+color12 = lighter grey
+color13 = violet
+color14 = light grey
+color15 = white light
