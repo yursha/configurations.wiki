@@ -67,3 +67,6 @@ Use `ssh-agent` to avoid retyping your password every time.
 exec ssh-agent bash
 ssh-add
 ```
+
+# Colors
+Go to https://github.com/solarized to set up colors pleasant for the eye.
