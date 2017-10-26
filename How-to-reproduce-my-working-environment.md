@@ -81,7 +81,7 @@ For Gnome Terminal - manually set this colors.
 #fdf6e3 // white light
 
 background // white light
-foreground // darker grey
+foreground // black light
 fadeColor // white light
 cursorColor // dark grey
 pointerColorBackground // light grey
