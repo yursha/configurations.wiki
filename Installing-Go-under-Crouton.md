@@ -1,0 +1,1 @@
+- [Download](https://golang.org/dl/) Golang binary distribution.
